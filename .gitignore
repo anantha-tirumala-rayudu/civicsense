@@ -1,0 +1,11 @@
+node_modules/
+.env
+backend/uploads/
+backend/error.txt
+backend/error_ascii.txt
+frontend/build/
+frontend/error.log
+frontend/error_ascii.log
+*.log
+.DS_Store
+.vscode/
